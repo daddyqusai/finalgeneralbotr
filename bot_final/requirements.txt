@@ -1,0 +1,19 @@
+# ===== المكتبات الأساسية =====
+python-telegram-bot==20.7
+aiohttp==3.9.1
+python-dotenv==1.0.0
+
+# ===== قاعدة البيانات =====
+# SQLite مدمج في Python (لا يحتاج تثبيت)
+
+# PostgreSQL (اختياري - للأداء العالي)
+# فك التعليق إذا USE_POSTGRESQL = True
+# psycopg2-binary==2.9.9
+
+# ===== Cache (اختياري - للسرعة)  
+# فك التعليق إذا USE_REDIS = True
+# redis==5.0.1
+
+# ===== أدوات إضافية =====
+pytz==2024.1
+Pillow==10.1.0
